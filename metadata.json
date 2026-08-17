@@ -1,0 +1,6 @@
+{
+  "name": "Luxury E-Commerce",
+  "description": "Minimalist luxury clothing e-commerce initial architecture with responsive catalog, elegant dark mode, and account login requirements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
